@@ -6,3 +6,5 @@
 [`memory`](/memory)
 # Hardware watchdog
 [`watchdog`](/watchdog)
+# OpenWrt router: wifi client, NextDNS
+[`openwrt`](/openwrt)
